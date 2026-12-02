@@ -260,4 +260,4 @@ maintainer approves it there with two-factor authentication.
 
 ## License
 
-MIT © Apryco, LLC
+MIT © JoJ API
