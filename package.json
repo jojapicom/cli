@@ -3,7 +3,7 @@
   "version": "0.4.0",
   "description": "Pull, develop and deploy the Worker code of your APIs on JoJ API from the command line",
   "license": "MIT",
-  "author": "Apryco, LLC",
+  "author": "JoJ API",
   "homepage": "https://github.com/jojapicom/cli#readme",
   "repository": {
     "type": "git",
